@@ -1,0 +1,36 @@
+{
+  "atmospheres": {
+    "forcing/MTGCM_equinox_SL/MGITM_160704_034036_AEQMAX.dat": "33f4f3b8ef2593e25de6fadee5b2cc550e8455eaf7e2b5ca8cc243a14f76dcb5",
+    "forcing/MTGCM_equinox_SL/MGITM_PERMAX2.dat": "74d6157e8a1a849e0ab515971347080209826f228a914b321b9cf8c4635250ee"
+  },
+  "baseline": "Pre-merge Hot C, native source tables, corrected M-GITM layout",
+  "build_manifest_sha256": "72d7e59703d914fc6e1332a23d54e62c07afc432cd38cf4bccb662ac4b5f8e1f",
+  "case": "pdco2",
+  "deck_sha256": "f1d48c97d2c843e92023aaa7ebd1f629013c7ab535999fae741ad71e92c86695",
+  "executable_sha256": "b4e341f95a70ec5173480a5f946885495dc35e91f0a28be8bf3025c6418a5a42",
+  "iterations": 100,
+  "openmp": "off",
+  "planet_radius_m": 3388250,
+  "ranks": {
+    "4": {
+      "speed_m_s": 2512.888,
+      "statistics_sha256": "5ad4ebc75310c0b888a09fb6ee9f9fdf193e9f94e1ed0c21222f0a926ef6e471",
+      "theoretical_injection_s_1": 2.102411e+28,
+      "vx_m_s": 7.43538,
+      "vy_m_s": -34.22657,
+      "vz_m_s": -1.307502
+    }
+  },
+  "repeat_evidence": "test_output/srcMars/hot-carbon-3388250m-20261210/pdco2/replay{4,8}-{a,b}",
+  "revisions": {
+    "AMPS": "621801a77f11a40e4cc0f95164d94eca54f27b2e",
+    "share": "0ca245c33711fcbed8be7b025570aaeb990a73a4",
+    "util": "ddb96a4c9a8beb087e3dc9bf6822e1bc4fbe36c0"
+  },
+  "seed": "1 + MPI rank",
+  "source_profile_sha256": "b811ba6a25ac3bdbe4ceb48005c51cce4c3a6b0803ce51c29aabc66cb6afd135",
+  "toolchain": {
+    "cxx": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+    "mpi": "mpirun (Open MPI) 4.0.3"
+  }
+}

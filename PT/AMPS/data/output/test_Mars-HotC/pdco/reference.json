@@ -1,0 +1,35 @@
+{
+  "atmospheres": {
+    "forcing/MTGCM_equinox_SL/MGITM_160704_034036_AEQMIN.dat": "fcf123fed7ebe0413f6a67e4b356d1c48e972fbf2d4560fbc6dbcb090da8fcad"
+  },
+  "baseline": "Pre-merge Hot C, native source tables, corrected M-GITM layout",
+  "build_manifest_sha256": "828fe728dc867e0dc2a8a7e44cd4d30090928384d7dc60d7e128502ff2169758",
+  "case": "pdco",
+  "deck_sha256": "fdd2267a37954140bce1d12c955c91a117eee8e0b392ed7de3a98179155a0c9e",
+  "executable_sha256": "f64415983f1fb15511bc308834412c92acb8fd6d1cfd347d55f098f5b2fd108b",
+  "iterations": 100,
+  "openmp": "off",
+  "planet_radius_m": 3388250,
+  "ranks": {
+    "4": {
+      "speed_m_s": 2756.989,
+      "statistics_sha256": "cb2cd7d86ebc6c082d5c01e0d4df7a038eb9f189301cad2975627d57d88f186f",
+      "theoretical_injection_s_1": 2.706735e+27,
+      "vx_m_s": 21.69232,
+      "vy_m_s": -29.58823,
+      "vz_m_s": 13.24485
+    }
+  },
+  "repeat_evidence": "test_output/srcMars/hot-carbon-3388250m-20261210/pdco/replay{4,8}-{a,b}",
+  "revisions": {
+    "AMPS": "621801a77f11a40e4cc0f95164d94eca54f27b2e",
+    "share": "0ca245c33711fcbed8be7b025570aaeb990a73a4",
+    "util": "ddb96a4c9a8beb087e3dc9bf6822e1bc4fbe36c0"
+  },
+  "seed": "1 + MPI rank",
+  "source_profile_sha256": "7600649dd190554d0e78de99a8eade2d2f501bfae8086b64188fb8072cc01438",
+  "toolchain": {
+    "cxx": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+    "mpi": "mpirun (Open MPI) 4.0.3"
+  }
+}

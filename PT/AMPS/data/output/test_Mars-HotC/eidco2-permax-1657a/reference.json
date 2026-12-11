@@ -1,0 +1,35 @@
+{
+  "atmospheres": {
+    "forcing/MTGCM_equinox_SL/MGITM_161029_072633_PERMAX.dat": "cba1d3817ad0ed10f30d04f414359ad97ab537acbd73069c2c8d477f7cb34f84"
+  },
+  "baseline": "Pre-merge Hot C, native source tables, corrected M-GITM layout",
+  "build_manifest_sha256": "8912e84e08f473af02feac789d04a0a3d86bbce942f54da5c516aae76bf67360",
+  "case": "eidco2-permax-1657a",
+  "deck_sha256": "1b52169035341fd6e6cb4058fad32a9a0805be8843036dbc7f277a8bb8b968a0",
+  "executable_sha256": "c109cb262085da40fa7aba45cd7c9a821f6595b9a1723c23883ff3aa969a4e78",
+  "iterations": 100,
+  "openmp": "off",
+  "planet_radius_m": 3388250,
+  "ranks": {
+    "4": {
+      "speed_m_s": 5019.229,
+      "statistics_sha256": "811ba8d73d336764e5b149e4f2e4b5a9c4902358ca8b74382e6313be8f1c96db",
+      "theoretical_injection_s_1": 5.508345e+23,
+      "vx_m_s": 23.72091,
+      "vy_m_s": -25.46139,
+      "vz_m_s": 10.33909
+    }
+  },
+  "repeat_evidence": "test_output/srcMars/hot-carbon-3388250m-20261210/eidco2-permax-1657a/replay{4,8}-{a,b}",
+  "revisions": {
+    "AMPS": "621801a77f11a40e4cc0f95164d94eca54f27b2e",
+    "share": "0ca245c33711fcbed8be7b025570aaeb990a73a4",
+    "util": "ddb96a4c9a8beb087e3dc9bf6822e1bc4fbe36c0"
+  },
+  "seed": "1 + MPI rank",
+  "source_profile_sha256": "eb0ee272cd6b0c19c32f377084108192542cdc444f26b19ef6e3cace22b4b893",
+  "toolchain": {
+    "cxx": "g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0",
+    "mpi": "mpirun (Open MPI) 4.0.3"
+  }
+}
