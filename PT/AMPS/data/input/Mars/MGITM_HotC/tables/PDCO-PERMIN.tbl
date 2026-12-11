@@ -1,0 +1,19 @@
+# AMPS Mars Hot C table
+# format = 1
+# kind = photon-spectrum
+# name = PDCO-PERMIN
+# reaction = CO + hv -> C + O
+# season = PERMIN
+# source = srcMars_PDCO/PDCO_freq.h block PDCO_CASE_PERMIN
+# source_sha256 = 58e0205e2c79264180f94f4d626a795cda9f594701483d07be9d88dd22e0bc7c
+# total_frequency_s-1 = 1.356945000000e-06
+# units = wavelength nm; bin-integrated frequency s^-1; total excess energy eV
+@array wavelength_nm double 12
+52.5 57.5 62.5 67.5 72.5 77.5 82.5 87.5
+92.5 97.5 102.5 107.5
+@array frequency_s-1 double 12
+0.000000000000e+00 0.000000000000e+00 0.000000000000e+00 0.000000000000e+00 0.000000000000e+00 4.918650000000e-08 2.660650000000e-08 1.833000000000e-07
+1.707290000000e-07 8.518400000000e-07 3.531000000000e-08 3.997300000000e-08
+@array excess_energy_eV double 12
+12.438395 10.384826 8.659829 7.190386 5.923626 4.820318 3.850744 2.991979
+2.226054 1.538685 0.918376 0.355771
