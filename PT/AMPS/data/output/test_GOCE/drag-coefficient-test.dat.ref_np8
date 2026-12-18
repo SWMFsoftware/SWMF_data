@@ -1,0 +1,52 @@
+# The drag-coefficient test (srcOrbiter/main.cpp, DragCoefficientTest): input and result of one case
+input=../flight.in
+case=epoch-042
+upstream_velocity_m_s=-7.842107817e+03 -2.481927049e+02 2.512408885e+01
+upstream_temperature_k=9.701996763e+02
+upstream_number_density_m-3[N2_NRLMSIS]=1.384794653e+15
+mass_kg[N2_NRLMSIS]=4.651734510e-26
+upstream_number_density_m-3[O2_NRLMSIS]=6.197535145e+13
+mass_kg[O2_NRLMSIS]=5.313525750e-26
+upstream_number_density_m-3[O_NRLMSIS]=2.459583493e+15
+mass_kg[O_NRLMSIS]=2.656762875e-26
+upstream_number_density_m-3[HE_NRLMSIS]=6.180137814e+12
+mass_kg[HE_NRLMSIS]=6.642156269e-27
+upstream_number_density_m-3[H_NRLMSIS]=1.130342651e+11
+mass_kg[H_NRLMSIS]=1.660539067e-27
+upstream_number_density_m-3[AR_NRLMSIS]=1.222697849e+12
+mass_kg[AR_NRLMSIS]=6.633521466e-26
+upstream_number_density_m-3[N_NRLMSIS]=3.503327552e+13
+mass_kg[N_NRLMSIS]=2.325867255e-26
+characteristic_speed_m_s=1.090000000e+04
+iterations=1575
+boltzmann_constant=1.380650300e-23
+seed=2013102842
+rank_seed_rule=1+((seed-1+rank) mod 2147483647)
+model[N2_NRLMSIS]=dria
+model[O2_NRLMSIS]=dria
+model[O_NRLMSIS]=dria
+model[HE_NRLMSIS]=dria
+model[H_NRLMSIS]=dria
+model[AR_NRLMSIS]=dria
+model[N_NRLMSIS]=dria
+wall_temperature_k=4.000000000e+02
+species.N2_NRLMSIS.energy_accommodation=8.200000000e-01
+species.O2_NRLMSIS.energy_accommodation=8.200000000e-01
+species.O_NRLMSIS.energy_accommodation=8.200000000e-01
+species.HE_NRLMSIS.energy_accommodation=8.200000000e-01
+species.H_NRLMSIS.energy_accommodation=8.200000000e-01
+species.AR_NRLMSIS.energy_accommodation=8.200000000e-01
+species.N_NRLMSIS.energy_accommodation=8.200000000e-01
+# species N2_NRLMSIS: model dria, alpha_E=0.82 (convention: 3/2 k T_r = (1-alpha_E) m v^2/2 + alpha_E 3/2 k Tw), wall temperature=400 K
+# species O2_NRLMSIS: model dria, alpha_E=0.82 (convention: 3/2 k T_r = (1-alpha_E) m v^2/2 + alpha_E 3/2 k Tw), wall temperature=400 K
+# species O_NRLMSIS: model dria, alpha_E=0.82 (convention: 3/2 k T_r = (1-alpha_E) m v^2/2 + alpha_E 3/2 k Tw), wall temperature=400 K
+# species HE_NRLMSIS: model dria, alpha_E=0.82 (convention: 3/2 k T_r = (1-alpha_E) m v^2/2 + alpha_E 3/2 k Tw), wall temperature=400 K
+# species H_NRLMSIS: model dria, alpha_E=0.82 (convention: 3/2 k T_r = (1-alpha_E) m v^2/2 + alpha_E 3/2 k Tw), wall temperature=400 K
+# species AR_NRLMSIS: model dria, alpha_E=0.82 (convention: 3/2 k T_r = (1-alpha_E) m v^2/2 + alpha_E 3/2 k Tw), wall temperature=400 K
+# species N_NRLMSIS: model dria, alpha_E=0.82 (convention: 3/2 k T_r = (1-alpha_E) m v^2/2 + alpha_E 3/2 k Tw), wall temperature=400 K
+mpi_processes=8
+projection_area_m2=1.162071356e+00
+sample_length=1000
+hits=289478
+Cd=3.334541381e+00
+sigma_Cd=1.251890758e-02
